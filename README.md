@@ -5,7 +5,7 @@ Welcome to my GitHub! I'm shizuku, a Computer Science student.
 ### 🎓 Education & Experience
 - **NCU (Nanchang University)** — B.S. in Software Engineering, 2022–2026
 - **SYSU (Sun Yat-sen University)** — M.S., 2026–2029 | Unified Understanding & Generation of Multimodal Large Models
-- **Tencent** — Intern, 2026.03–2026.06 | Inference Optimization for Multimodal Large Models
+
 
 ### 🚀 Open Source Contributions
 - **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — `MasterService` Unidirectional DAG Decomposition ([#6219](https://github.com/kvcache-ai/Mooncake/issues/6219))
